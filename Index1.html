@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Product Dashboard</title>
+    <link rel="stylesheet" href="Style1.css">
+    </head>
+    
+        
+</head>
+<body>
+    <div id="dashboard">
+        <h1>ASH - Product Dashboard</h1>
+        
+        <div id="controls">
+            <input type="text" id="search" placeholder="Search by name or category">
+            <select id="sort">
+                <option value="default">Sort by Price</option>
+                <option value="low-to-high">Low to High</option>
+                <option value="high-to-low">High to Low</option>
+            </select>
+            <button id="auto-refresh">Start Auto-Refresh</button>
+        </div>
+        
+        <div id="loader">Loading products... <span style="color: hsl(211, 100%, 50%);">⏳</span></div>
+        <div id="error"></div>
+        
+        <div id="products-container"></div>
+    </div>
+
+    <script src="Script1.js"></script>
+</body>
+</html>
